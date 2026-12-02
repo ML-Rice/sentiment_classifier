@@ -11,7 +11,7 @@ REPORTS = ROOT / "reports"
 ALPHA = 0.5             
 N_BOOTSTRAP = 200       
 TOP_N = 20
-MIN_COUNTS = [50, 500]  
+MIN_COUNTS = [500]  
 SEED = 42
 
 

@@ -8,7 +8,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 REPORTS = ROOT / "reports"
-MIN_COUNTS = [50, 500]
+MIN_COUNTS = [500]
 COLORS = {"positive": "#257de0", "negative": "#ec4647"}  
 TEXT = "#191919"
 TEXT_SECONDARY = "#666666"
